@@ -16,31 +16,6 @@ DOMAIN-SUFFIX,tailscale.com,DIRECT
 DOMAIN-SUFFIX,cloudflare.com,DIRECT
 DOMAIN-SUFFIX,cdn.hf.co,DIRECT
 DOMAIN-SUFFIX,hf-mirror.com,DIRECT
-DOMAIN,sakuracat.link,DIRECT
-DOMAIN,sakura-cat.club,DIRECT
-DOMAIN,sub.sakuracat.club,DIRECT
-DOMAIN-SUFFIX,microsoft.com,DIRECT
-DOMAIN-SUFFIX,microsoftstore.com,DIRECT
-DOMAIN-SUFFIX,windowsupdate.com,DIRECT
-DOMAIN-SUFFIX,windows.com,DIRECT
-DOMAIN-SUFFIX,live.com,DIRECT
-DOMAIN-SUFFIX,xboxlive.com,DIRECT
-DOMAIN-SUFFIX,office.com,DIRECT
-DOMAIN-SUFFIX,msftconnecttest.com,DIRECT
-DOMAIN-SUFFIX,msauth.net,DIRECT
-DOMAIN-SUFFIX,msftauth.net,DIRECT
-DOMAIN-SUFFIX,steamcontent.com,DIRECT
-DOMAIN-SUFFIX,steamgames.com,DIRECT
-DOMAIN-SUFFIX,steamserver.net,DIRECT
-DOMAIN-SUFFIX,steampowered.com,DIRECT
-DOMAIN-SUFFIX,steamstatic.com,DIRECT
-DOMAIN-SUFFIX,steamusercontent.com,DIRECT
-DOMAIN,steambroadcast.akamaized.net,DIRECT
-DOMAIN,steamcdn-a.akamaihd.net,DIRECT
-DOMAIN,steamcommunity-a.akamaihd.net,DIRECT
-DOMAIN,steamstore-a.akamaihd.net,DIRECT
-DOMAIN,steamusercontent-a.akamaihd.net,DIRECT
-DOMAIN,steamuserimages-a.akamaihd.net,DIRECT
 DOMAIN,dl.google.com,DIRECT
 DOMAIN,download.amd.com,DIRECT
 DOMAIN-SUFFIX,citrix.com,DIRECT
@@ -58,6 +33,32 @@ DOMAIN-SUFFIX,gh.monlor.com,DIRECT
 DOMAIN-SUFFIX,ghproxy.imciel.com,DIRECT
 DOMAIN-SUFFIX,cdn.statically.io,DIRECT
 DOMAIN-SUFFIX,raw.githack.com,DIRECT
+
+# DOMAIN,sakuracat.link,DIRECT
+# DOMAIN,sakura-cat.club,DIRECT
+# DOMAIN,sub.sakuracat.club,DIRECT
+# DOMAIN-SUFFIX,microsoft.com,DIRECT
+# DOMAIN-SUFFIX,microsoftstore.com,DIRECT
+# DOMAIN-SUFFIX,windowsupdate.com,DIRECT
+# DOMAIN-SUFFIX,windows.com,DIRECT
+# DOMAIN-SUFFIX,live.com,DIRECT
+# DOMAIN-SUFFIX,xboxlive.com,DIRECT
+# DOMAIN-SUFFIX,office.com,DIRECT
+# DOMAIN-SUFFIX,msftconnecttest.com,DIRECT
+# DOMAIN-SUFFIX,msauth.net,DIRECT
+# DOMAIN-SUFFIX,msftauth.net,DIRECT
+# DOMAIN-SUFFIX,steamcontent.com,DIRECT
+# DOMAIN-SUFFIX,steamgames.com,DIRECT
+# DOMAIN-SUFFIX,steamserver.net,DIRECT
+# DOMAIN-SUFFIX,steampowered.com,DIRECT
+# DOMAIN-SUFFIX,steamstatic.com,DIRECT
+# DOMAIN-SUFFIX,steamusercontent.com,DIRECT
+# DOMAIN,steambroadcast.akamaized.net,DIRECT
+# DOMAIN,steamcdn-a.akamaihd.net,DIRECT
+# DOMAIN,steamcommunity-a.akamaihd.net,DIRECT
+# DOMAIN,steamstore-a.akamaihd.net,DIRECT
+# DOMAIN,steamusercontent-a.akamaihd.net,DIRECT
+# DOMAIN,steamuserimages-a.akamaihd.net,DIRECT
 
 # [OPENAI]
 DOMAIN-SUFFIX,chatgpt.com,OPENAI
