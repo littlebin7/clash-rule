@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,gh.monlor.com,DIRECT
 DOMAIN-SUFFIX,ghproxy.imciel.com,DIRECT
 DOMAIN-SUFFIX,cdn.statically.io,DIRECT
 DOMAIN-SUFFIX,raw.githack.com,DIRECT
+DOMAIN-SUFFIX,figma.com,DIRECT
 
 # DOMAIN,sakuracat.link,DIRECT
 # DOMAIN,sakura-cat.club,DIRECT
