@@ -34,6 +34,11 @@ DOMAIN-SUFFIX,ghproxy.imciel.com,DIRECT
 DOMAIN-SUFFIX,cdn.statically.io,DIRECT
 DOMAIN-SUFFIX,raw.githack.com,DIRECT
 DOMAIN-SUFFIX,figma.com,DIRECT
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com,DIRECT
+DOMAIN-SUFFIX,gvt1.com,DIRECT
+DOMAIN-SUFFIX,gvt2.com,DIRECT
+DOMAIN-SUFFIX,dl.google.com,DIRECT
+DOMAIN-SUFFIX,android.clients.google.com,DIRECT
 
 # DOMAIN,sakuracat.link,DIRECT
 # DOMAIN,sakura-cat.club,DIRECT
