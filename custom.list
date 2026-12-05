@@ -39,6 +39,7 @@ DOMAIN-SUFFIX,gvt1.com,DIRECT
 DOMAIN-SUFFIX,gvt2.com,DIRECT
 DOMAIN-SUFFIX,dl.google.com,DIRECT
 DOMAIN-SUFFIX,android.clients.google.com,DIRECT
+DOMAIN-SUFFIX,githubusercontent.com,DIRECT
 
 # DOMAIN,sakuracat.link,DIRECT
 # DOMAIN,sakura-cat.club,DIRECT
