@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,android.clients.google.com,DIRECT
 DOMAIN-SUFFIX,githubusercontent.com,DIRECT
 DOMAIN-SUFFIX,obsproject.com,DIRECT
 DOMAIN-SUFFIX,ftp.acc.umu.se,DIRECT
+DOMAIN-SUFFIX,map.fastlydns.net,DIRECT
 
 # DOMAIN,sakuracat.link,DIRECT
 # DOMAIN,sakura-cat.club,DIRECT
