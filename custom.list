@@ -11,11 +11,15 @@ DOMAIN-SUFFIX,jetbrains.com,DIRECT
 DOMAIN-SUFFIX,ubuntu.com,DIRECT
 DOMAIN-SUFFIX,hf.co,DIRECT
 DOMAIN-SUFFIX,huggingface.co,DIRECT
+DOMAIN-SUFFIX,huggingfaceusercontent.com,DIRECT
+DOMAIN-SUFFIX,hf.space,DIRECT
 DOMAIN-SUFFIX,fw.gl-inet.com,DIRECT
 DOMAIN-SUFFIX,tailscale.com,DIRECT
 DOMAIN-SUFFIX,cloudflare.com,DIRECT
 DOMAIN-SUFFIX,cdn.hf.co,DIRECT
 DOMAIN-SUFFIX,hf-mirror.com,DIRECT
+DOMAIN-SUFFIX,cas-bridge.xethub.hf.co,DIRECT
+DOMAIN-SUFFIX,xethub.hf.co,DIRECT
 DOMAIN,dl.google.com,DIRECT
 DOMAIN,download.amd.com,DIRECT
 DOMAIN-SUFFIX,citrix.com,DIRECT
@@ -37,12 +41,12 @@ DOMAIN-SUFFIX,figma.com,DIRECT
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com,DIRECT
 DOMAIN-SUFFIX,gvt1.com,DIRECT
 DOMAIN-SUFFIX,gvt2.com,DIRECT
-DOMAIN-SUFFIX,dl.google.com,DIRECT
 DOMAIN-SUFFIX,android.clients.google.com,DIRECT
 DOMAIN-SUFFIX,githubusercontent.com,DIRECT
 DOMAIN-SUFFIX,obsproject.com,DIRECT
 DOMAIN-SUFFIX,ftp.acc.umu.se,DIRECT
 DOMAIN-SUFFIX,map.fastlydns.net,DIRECT
+
 
 # DOMAIN,sakuracat.link,DIRECT
 # DOMAIN,sakura-cat.club,DIRECT
