@@ -2,7 +2,15 @@
 # The third column is the target policy used by the current template.
 
 # [DIRECT]
+DOMAIN,0b96e976-9ec3-44c0-aa2b-30bf8b0792ea.com,DIRECT
+DOMAIN-SUFFIX,clash-sub.lizhengbin.work,DIRECT
 DOMAIN-SUFFIX,lizhengbin.work,DIRECT
+DOMAIN,stun.l.google.com,DIRECT
+DOMAIN,stun.cloudflare.com,DIRECT
+DOMAIN,stun.nextcloud.com,DIRECT
+DOMAIN,stun.qq.com,DIRECT
+DOMAIN,stun.miwifi.com,DIRECT
+DOMAIN,stun.antisip.com,DIRECT
 DOMAIN-SUFFIX,bing.com,DIRECT
 DOMAIN-SUFFIX,bing.net,DIRECT
 DOMAIN-SUFFIX,ai-pixel.online,DIRECT
@@ -46,6 +54,7 @@ DOMAIN-SUFFIX,githubusercontent.com,DIRECT
 DOMAIN-SUFFIX,obsproject.com,DIRECT
 DOMAIN-SUFFIX,ftp.acc.umu.se,DIRECT
 DOMAIN-SUFFIX,map.fastlydns.net,DIRECT
+
 
 
 # DOMAIN,sakuracat.link,DIRECT
