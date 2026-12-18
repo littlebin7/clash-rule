@@ -55,6 +55,101 @@ DOMAIN-SUFFIX,obsproject.com,DIRECT
 DOMAIN-SUFFIX,ftp.acc.umu.se,DIRECT
 DOMAIN-SUFFIX,map.fastlydns.net,DIRECT
 
+# ===== Windows / Office / VS Code =====
+DOMAIN-SUFFIX,windowsupdate.com,DIRECT
+DOMAIN-SUFFIX,update.microsoft.com,DIRECT
+DOMAIN-SUFFIX,delivery.mp.microsoft.com,DIRECT
+DOMAIN-SUFFIX,download.microsoft.com,DIRECT
+DOMAIN-SUFFIX,download.prss.microsoft.com,DIRECT
+DOMAIN-SUFFIX,officecdn.microsoft.com,DIRECT
+DOMAIN-SUFFIX,storeedge.microsoft.com,DIRECT
+DOMAIN-SUFFIX,mp.microsoft.com,DIRECT
+DOMAIN-SUFFIX,ctldl.windowsupdate.com,DIRECT
+DOMAIN-SUFFIX,msftconnecttest.com,DIRECT
+DOMAIN-SUFFIX,msftncsi.com,DIRECT
+DOMAIN-SUFFIX,msauth.net,DIRECT
+DOMAIN-SUFFIX,msftauth.net,DIRECT
+DOMAIN-SUFFIX,visualstudio.com,DIRECT
+DOMAIN-SUFFIX,visualstudio.microsoft.com,DIRECT
+DOMAIN-SUFFIX,gallery.vsassets.io,DIRECT
+DOMAIN-SUFFIX,az764295.vo.msecnd.net,DIRECT
+
+# ===== Apple 更新 / iCloud 国内 CDN =====
+DOMAIN-SUFFIX,updates.cdn-apple.com,DIRECT
+DOMAIN-SUFFIX,updates-http.cdn-apple.com,DIRECT
+DOMAIN-SUFFIX,appldnld.apple.com,DIRECT
+DOMAIN-SUFFIX,swcdn.apple.com,DIRECT
+DOMAIN-SUFFIX,swdist.apple.com,DIRECT
+DOMAIN-SUFFIX,swdownload.apple.com,DIRECT
+DOMAIN-SUFFIX,swscan.apple.com,DIRECT
+DOMAIN-SUFFIX,gdmf.apple.com,DIRECT
+DOMAIN-SUFFIX,mesu.apple.com,DIRECT
+DOMAIN-SUFFIX,oscdn.apple.com,DIRECT
+DOMAIN-SUFFIX,aaplimg.com,DIRECT
+DOMAIN-SUFFIX,mzstatic.com,DIRECT
+DOMAIN-SUFFIX,icloud-content.com,DIRECT
+DOMAIN-SUFFIX,icloud.com.cn,DIRECT
+
+# ===== Steam / 国内游戏下载 CDN =====
+DOMAIN-SUFFIX,steamserver.net,DIRECT
+DOMAIN-SUFFIX,steamcontent.com,DIRECT
+DOMAIN-SUFFIX,cm.steampowered.com,DIRECT
+DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,DIRECT
+DOMAIN-SUFFIX,steamchina.com,DIRECT
+DOMAIN-SUFFIX,dl.steam.clngaa.com,DIRECT
+DOMAIN-SUFFIX,st.dl.bscstorage.net,DIRECT
+DOMAIN-SUFFIX,st.dl.eccdnx.com,DIRECT
+DOMAIN-SUFFIX,xz.pphimalayanrt.com,DIRECT
+DOMAIN-SUFFIX,cdn-ali.content.steamchina.com,DIRECT
+DOMAIN-SUFFIX,cdn-ws.content.steamchina.com,DIRECT
+DOMAIN-SUFFIX,cdn-qc.content.steamchina.com,DIRECT
+DOMAIN-SUFFIX,assets1.xboxlive.cn,DIRECT
+DOMAIN-SUFFIX,assets2.xboxlive.cn,DIRECT
+DOMAIN-SUFFIX,epicgames-download1-1251447533.file.myqcloud.com,DIRECT
+DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubionline.com.cn,DIRECT
+
+# ===== Linux 官方源（可选；国内镜像已在 cn 规则里可不再加） =====
+DOMAIN-SUFFIX,deb.debian.org,DIRECT
+DOMAIN-SUFFIX,security.debian.org,DIRECT
+DOMAIN-SUFFIX,download.fedoraproject.org,DIRECT
+DOMAIN-SUFFIX,dl-cdn.alpinelinux.org,DIRECT
+DOMAIN-SUFFIX,mirrors.kernel.org,DIRECT
+DOMAIN-SUFFIX,download.opensuse.org,DIRECT
+DOMAIN-SUFFIX,geo.mirror.pkgbuild.com,DIRECT
+DOMAIN-SUFFIX,mirror.stream.centos.org,DIRECT
+DOMAIN-SUFFIX,download.rockylinux.org,DIRECT
+DOMAIN-SUFFIX,repo.almalinux.org,DIRECT
+DOMAIN-SUFFIX,cache.nixos.org,DIRECT
+
+# ===== 开发包源（可选；没配国内源再加） =====
+DOMAIN-SUFFIX,pypi.org,DIRECT
+DOMAIN-SUFFIX,files.pythonhosted.org,DIRECT
+DOMAIN-SUFFIX,registry.npmjs.org,DIRECT
+DOMAIN-SUFFIX,repo.maven.apache.org,DIRECT
+DOMAIN-SUFFIX,repo1.maven.org,DIRECT
+DOMAIN-SUFFIX,services.gradle.org,DIRECT
+DOMAIN-SUFFIX,plugins.gradle.org,DIRECT
+DOMAIN-SUFFIX,api.nuget.org,DIRECT
+DOMAIN-SUFFIX,globalcdn.nuget.org,DIRECT
+DOMAIN-SUFFIX,crates.io,DIRECT
+DOMAIN-SUFFIX,static.crates.io,DIRECT
+DOMAIN-SUFFIX,static.rust-lang.org,DIRECT
+DOMAIN-SUFFIX,repo.anaconda.com,DIRECT
+DOMAIN-SUFFIX,conda.anaconda.org,DIRECT
+DOMAIN-SUFFIX,download.docker.com,DIRECT
+DOMAIN-SUFFIX,maven.google.com,DIRECT
+DOMAIN-SUFFIX,jetbrains.com.cn,DIRECT
+
+# ===== 基础设施 =====
+DOMAIN-SUFFIX,time.windows.com,DIRECT
+DOMAIN-SUFFIX,time.apple.com,DIRECT
+DOMAIN-SUFFIX,captive.apple.com,DIRECT
+DOMAIN-SUFFIX,detectportal.firefox.com,DIRECT
+DOMAIN-SUFFIX,crl.microsoft.com,DIRECT
+DOMAIN-SUFFIX,ocsp.digicert.com,DIRECT
+DOMAIN-SUFFIX,ocsp.sectigo.com,DIRECT
+
+
 
 
 # DOMAIN,sakuracat.link,DIRECT
