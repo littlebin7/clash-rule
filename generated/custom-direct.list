@@ -7,11 +7,15 @@ DOMAIN-SUFFIX,jetbrains.com
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,huggingfaceusercontent.com
+DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,fw.gl-inet.com
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,cdn.hf.co
 DOMAIN-SUFFIX,hf-mirror.com
+DOMAIN-SUFFIX,cas-bridge.xethub.hf.co
+DOMAIN-SUFFIX,xethub.hf.co
 DOMAIN,dl.google.com
 DOMAIN,download.amd.com
 DOMAIN-SUFFIX,citrix.com
@@ -33,7 +37,6 @@ DOMAIN-SUFFIX,figma.com
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gvt2.com
-DOMAIN-SUFFIX,dl.google.com
 DOMAIN-SUFFIX,android.clients.google.com
 DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,obsproject.com
