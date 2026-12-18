@@ -1,4 +1,12 @@
+DOMAIN,0b96e976-9ec3-44c0-aa2b-30bf8b0792ea.com
+DOMAIN-SUFFIX,clash-sub.lizhengbin.work
 DOMAIN-SUFFIX,lizhengbin.work
+DOMAIN,stun.l.google.com
+DOMAIN,stun.cloudflare.com
+DOMAIN,stun.nextcloud.com
+DOMAIN,stun.qq.com
+DOMAIN,stun.miwifi.com
+DOMAIN,stun.antisip.com
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,bing.net
 DOMAIN-SUFFIX,ai-pixel.online
