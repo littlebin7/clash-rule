@@ -116,24 +116,35 @@ DOMAIN-SUFFIX,epicgames-download1-1251447533.file.myqcloud.com,DIRECT
 DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubionline.com.cn,DIRECT
 
 # ===== Linux 官方源（可选；国内镜像已在 cn 规则里可不再加） =====
-# 直连实测慢/失败、已移出（改由代理规则接管或使用国内镜像）：
-# deb.debian.org、security.debian.org、dl-cdn.alpinelinux.org、mirrors.kernel.org、
-# mirror.stream.centos.org、cache.nixos.org；repo.almalinux.org 上游规则集未覆盖，见 [PROXY]
+DOMAIN-SUFFIX,deb.debian.org,DIRECT
+DOMAIN-SUFFIX,security.debian.org,DIRECT
 DOMAIN-SUFFIX,download.fedoraproject.org,DIRECT
+DOMAIN-SUFFIX,dl-cdn.alpinelinux.org,DIRECT
+DOMAIN-SUFFIX,mirrors.kernel.org,DIRECT
 DOMAIN-SUFFIX,download.opensuse.org,DIRECT
 DOMAIN-SUFFIX,geo.mirror.pkgbuild.com,DIRECT
+DOMAIN-SUFFIX,mirror.stream.centos.org,DIRECT
 DOMAIN-SUFFIX,download.rockylinux.org,DIRECT
+DOMAIN-SUFFIX,repo.almalinux.org,DIRECT
+DOMAIN-SUFFIX,cache.nixos.org,DIRECT
 
 # ===== 开发包源（可选；没配国内源再加） =====
-# 直连实测慢/失败、已移出（改由代理规则接管或使用国内镜像）：
-# pypi.org、files.pythonhosted.org、crates.io、static.crates.io、static.rust-lang.org、
-# download.docker.com、repo1.maven.org、repo.anaconda.com、globalcdn.nuget.org、maven.google.com
+DOMAIN-SUFFIX,pypi.org,DIRECT
+DOMAIN-SUFFIX,files.pythonhosted.org,DIRECT
 DOMAIN-SUFFIX,registry.npmjs.org,DIRECT
 DOMAIN-SUFFIX,repo.maven.apache.org,DIRECT
+DOMAIN-SUFFIX,repo1.maven.org,DIRECT
 DOMAIN-SUFFIX,services.gradle.org,DIRECT
 DOMAIN-SUFFIX,plugins.gradle.org,DIRECT
 DOMAIN-SUFFIX,api.nuget.org,DIRECT
+DOMAIN-SUFFIX,globalcdn.nuget.org,DIRECT
+DOMAIN-SUFFIX,crates.io,DIRECT
+DOMAIN-SUFFIX,static.crates.io,DIRECT
+DOMAIN-SUFFIX,static.rust-lang.org,DIRECT
+DOMAIN-SUFFIX,repo.anaconda.com,DIRECT
 DOMAIN-SUFFIX,conda.anaconda.org,DIRECT
+DOMAIN-SUFFIX,download.docker.com,DIRECT
+DOMAIN-SUFFIX,maven.google.com,DIRECT
 DOMAIN-SUFFIX,jetbrains.com.cn,DIRECT
 
 # ===== 基础设施 =====
@@ -189,4 +200,4 @@ DOMAIN-SUFFIX,featuregates.org,OPENAI
 # [PROXY]
 DOMAIN-SUFFIX,dsh-plugin.org,🚀 节点选择
 DOMAIN-SUFFIX,nullmothsystems.com,🚀 节点选择
-DOMAIN-SUFFIX,repo.almalinux.org,🚀 节点选择
+
